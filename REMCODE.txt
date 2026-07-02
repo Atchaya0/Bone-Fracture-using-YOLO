@@ -1,0 +1,15 @@
+<div class="col-md-6 text-center mb-4">
+                    <img src="static/img13.jpg" alt="Line" class="img-fluid mb-3" width="300" height="300">
+                    <h3>Line</h3>
+                    <p>Detect line fractures to help in proper alignment and healing of bones.</p>
+                </div>
+                <div class="col-md-6 text-center mb-4">
+                    <img src="static/img11.jpg" alt="Angle" class="img-fluid mb-3" width="300" height="300">
+                    <h3>Angle</h3>
+                    <p>Identify angled fractures to prevent further misalignment and complications.</p>
+                </div>
+                <div class="col-md-6 text-center mb-4">
+                    <img src="static/img14.jpg" alt="Messed_up_angle" class="img-fluid mb-3" width="300" height="300">
+                    <h3>Messed_up_angle</h3>
+                    <p>Analyze complex fractures with messed-up angles for better surgical planning.</p>
+                </div>
